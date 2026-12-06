@@ -3,3 +3,4 @@
 - feat(kds): build real-time kitchen display system order lifecycle events
 - refactor(middleware): add robust party size and ISO timestamp validators
 - perf(db): add foreign key B-Tree indexes across 8 PostgreSQL tables
+- docs(architecture): document optimistic locking and mutex fallback flow

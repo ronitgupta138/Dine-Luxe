@@ -1,1 +1,2 @@
 - feat(redis): implement distributed mutex lock (SET NX EX 10) for bookings
+- test(concurrency): add Artillery race test suite for concurrent table reservations

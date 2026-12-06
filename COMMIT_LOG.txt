@@ -10,3 +10,4 @@
 - fix(auth): resolve session token expiration handling in Express middleware
 - feat(analytics): add daily revenue and table utilization summary queries
 - docs(api): publish complete Postman collection and API reference docs
+- refactor(client): modularize Next.js components for sub-millisecond rendering

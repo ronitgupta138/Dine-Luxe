@@ -2,3 +2,4 @@
 - test(concurrency): add Artillery race test suite for concurrent table reservations
 - feat(kds): build real-time kitchen display system order lifecycle events
 - refactor(middleware): add robust party size and ISO timestamp validators
+- perf(db): add foreign key B-Tree indexes across 8 PostgreSQL tables

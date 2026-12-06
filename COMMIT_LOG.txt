@@ -6,3 +6,4 @@
 - docs(architecture): document optimistic locking and mutex fallback flow
 - feat(menu): add category-based menu filtering and instant cache invalidation
 - test(api): add end-to-end integration tests for reservation and POS billing
+- chore(ci): configure automated GitHub Actions workflow for linting and tests

@@ -9,3 +9,4 @@
 - chore(ci): configure automated GitHub Actions workflow for linting and tests
 - fix(auth): resolve session token expiration handling in Express middleware
 - feat(analytics): add daily revenue and table utilization summary queries
+- docs(api): publish complete Postman collection and API reference docs

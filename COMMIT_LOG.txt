@@ -4,3 +4,4 @@
 - refactor(middleware): add robust party size and ISO timestamp validators
 - perf(db): add foreign key B-Tree indexes across 8 PostgreSQL tables
 - docs(architecture): document optimistic locking and mutex fallback flow
+- feat(menu): add category-based menu filtering and instant cache invalidation

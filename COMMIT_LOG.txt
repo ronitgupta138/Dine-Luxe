@@ -12,3 +12,4 @@
 - docs(api): publish complete Postman collection and API reference docs
 - refactor(client): modularize Next.js components for sub-millisecond rendering
 - feat(webhook): add Stripe webhook signature verification and idempotency
+- chore(docker): add production Dockerfile and docker-compose orchestration

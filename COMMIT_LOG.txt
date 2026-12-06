@@ -1,3 +1,4 @@
 - feat(redis): implement distributed mutex lock (SET NX EX 10) for bookings
 - test(concurrency): add Artillery race test suite for concurrent table reservations
 - feat(kds): build real-time kitchen display system order lifecycle events
+- refactor(middleware): add robust party size and ISO timestamp validators

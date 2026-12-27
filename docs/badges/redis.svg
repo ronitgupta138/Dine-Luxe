@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="22" role="img" aria-label="Redis: ioredis">
+  <rect width="116" height="22" rx="3" fill="#1e293b"/>
+  <rect x="51" width="65" height="22" rx="3" fill="#0891b2"/>
+  <rect x="51" width="4" height="22" fill="#0891b2"/>
+  <g fill="#f8fafc" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="11" font-weight="600">
+    <text x="25.5" y="15">Redis</text>
+    <text x="83.5" y="15">ioredis</text>
+  </g>
+</svg>
